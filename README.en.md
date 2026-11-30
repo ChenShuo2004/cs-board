@@ -66,22 +66,19 @@ Upload a reference voice, paste a Chinese script, choose from **12 built-in visu
       🎁 Sign up via the <a href="https://metaso.cn/minimax-h3/?s=cs-board">CS Board partner link</a> for bonus credits and exclusive offers.
     </td>
   </tr>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <a href="https://mozhenzhen.com/go/cs-board">
+        <img src="assets/sponsors/mozhenzhen.jpg" width="200" alt="Mozhenzhen AI price comparison and model verification">
+      </a>
+    </td>
+    <td valign="middle">
+      <b>Spend Smarter on AI | Mozhenzhen</b><br>
+      Free AI price comparison and model verification: <b>2,000+ models · 350,000+ channels</b> covering official subscriptions, pay-as-you-go APIs, and packages; <b>5,000+ relay providers · 100,000 reports</b> for model checks and user reviews. Browse <b>1,200+ sellers · 20,000+ listings</b> for accounts and top-ups, plus daily free-credit deals. Mozhenzhen does not sell AI services; rankings are based on data.<br><br>
+      👉 Visit Mozhenzhen via the <a href="https://mozhenzhen.com/go/cs-board">CS Board partner link</a> to check prices, model authenticity, and reviews before buying.
+    </td>
+  </tr>
 </table>
-
-### 🐼 Partner Recommendation: Check Mozhenzhen Before Spending on AI
-
-Worried about overpaying, fake models, or unreliable sellers?
-
-<a href="https://mozhenzhen.com/go/cs-board">
-  <img src="assets/sponsors/mozhenzhen.jpg" width="100%" alt="CS Board × Mozhenzhen: AI price comparisons, model verification, account and top-up directories, and free credits">
-</a>
-
-- 🏷️ **Price comparison** — 2,000+ models across 350,000+ channels. Compare official subscriptions, pay-as-you-go APIs, and converted package prices, ranked by cost.
-- 🛡️ **Model verification** — 5,000+ API relay providers and 100,000 reports. Read real user reviews and check for substituted or degraded models.
-- 🧭 **Account / top-up directory** — 1,200+ sellers and 20,000+ listings, including ready-made accounts, top-ups, and team seats. Check prices, delivery speed, and after-sales guarantees before buying.
-- 🎁 **Free credits and deals** — Daily updates on free credits and promotions, plus a directory of community-run free services.
-
-⭐ **All features are free.** Mozhenzhen does not sell AI services; rankings are based on data. 👉 [Check mozhenzhen.com](https://mozhenzhen.com/go/cs-board)
 
 ---
 
