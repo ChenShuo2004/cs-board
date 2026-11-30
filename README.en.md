@@ -68,6 +68,21 @@ Upload a reference voice, paste a Chinese script, choose from **12 built-in visu
   </tr>
 </table>
 
+### 🐼 Partner Recommendation: Check Mozhenzhen Before Spending on AI
+
+Worried about overpaying, fake models, or unreliable sellers?
+
+<a href="https://mozhenzhen.com/go/cs-board">
+  <img src="assets/sponsors/mozhenzhen.jpg" width="100%" alt="CS Board × Mozhenzhen: AI price comparisons, model verification, account and top-up directories, and free credits">
+</a>
+
+- 🏷️ **Price comparison** — 2,000+ models across 350,000+ channels. Compare official subscriptions, pay-as-you-go APIs, and converted package prices, ranked by cost.
+- 🛡️ **Model verification** — 5,000+ API relay providers and 100,000 reports. Read real user reviews and check for substituted or degraded models.
+- 🧭 **Account / top-up directory** — 1,200+ sellers and 20,000+ listings, including ready-made accounts, top-ups, and team seats. Check prices, delivery speed, and after-sales guarantees before buying.
+- 🎁 **Free credits and deals** — Daily updates on free credits and promotions, plus a directory of community-run free services.
+
+⭐ **All features are free.** Mozhenzhen does not sell AI services; rankings are based on data. 👉 [Check mozhenzhen.com](https://mozhenzhen.com/go/cs-board)
+
 ---
 
 ## Pipeline
