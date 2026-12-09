@@ -63,7 +63,7 @@ Upload a reference voice, paste a Chinese script, choose from **12 built-in visu
     </td>
     <td valign="middle">
       <b>MiniMax H3 Video Generation API | MetaSOTA</b><br>
-      Cost-effective MiniMax H3 video generation: <b>768P from ¥0.09/s, 2K from ¥0.15/s</b>. Native 2K with synced audio, <b>OpenAI-compatible API</b>, and <b>ComfyUI</b> support—no self-hosted GPU required.<br><br>
+      Cost-effective video generation backed by 8,000 GPUs: <b>768P from ¥0.01/s, 1080P from ¥0.016/s</b>. Generate <b>30-second videos in one go</b> with an <b>OpenAI-compatible API</b> and <b>ComfyUI</b> support, at a lower cost than running locally.<br><br>
       🎁 Sign up via the <a href="https://metaso.cn/minimax-h3/?s=cs-board">CS Board partner link</a> for bonus credits and exclusive offers.
     </td>
   </tr>

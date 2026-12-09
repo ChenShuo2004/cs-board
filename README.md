@@ -64,7 +64,7 @@
     </td>
     <td valign="middle">
       <b>MiniMax H3 视频生成 API｜秘塔科技</b><br>
-      秘塔科技提供高性价比的 MiniMax H3 视频生成服务：<b>768P 仅 0.09 元/秒，2K 仅 0.15 元/秒</b>。支持原生 2K、音画同步，API 兼容 <b>OpenAI 协议</b>，同时支持 <b>ComfyUI</b>，无需自行部署 GPU。<br><br>
+      8,000 张 GPU 支撑的高性价比视频生成服务：<b>768P 低至 0.01 元/秒，1080P 低至 0.016 元/秒</b>。支持<b>直出 30 秒视频</b>，API 兼容 <b>OpenAI 协议</b>，同时支持 <b>ComfyUI</b>，比本地部署还便宜。<br><br>
       🎁 通过 <a href="https://metaso.cn/minimax-h3/?s=cs-board">cs-board专属链接注册</a>，即可领取赠送额度及专属优惠。
     </td>
   </tr>
